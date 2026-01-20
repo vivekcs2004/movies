@@ -1,0 +1,39 @@
+#api call for listing movies
+###
+GET http://127.0.0.1:8000/list/
+Accept: application/json
+
+#api call for adding movies
+###
+POST http://127.0.0.1:8000/list/
+Content-Type: application/json
+
+{
+    "title":"After the storm 2",
+    "year" :2016,
+    "genre":"drama",
+    "language":"japanese",
+    "runtime":1.57
+}
+
+#api call for listing movies
+###
+GET http://127.0.0.1:8000/list/1/
+Accept: application/json
+
+#api call for deleting movie
+###
+DELETE http://127.0.0.1:8000/list/2/
+
+
+#api call for updating
+###
+PUT http://127.0.0.1:8000/list/1/
+Content-Type: application/json
+
+{
+    "title":"after the stormmmm"
+}
+
+
+
